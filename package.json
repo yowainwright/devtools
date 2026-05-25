@@ -98,5 +98,104 @@
   ],
   "bin": {
     "intent": "./bin/intent.js"
+  },
+  "pastoralist": {
+    "appendix": {
+      "@tanstack/devtools@workspace:*": {
+        "dependents": {
+          "root": "@tanstack/devtools (unused override)",
+          "@tanstack/devtools-example-angular-panel": "@tanstack/devtools@^0.12.2",
+          "@tanstack/query-example-vue-basic": "@tanstack/devtools@^0.12.2",
+          "@tanstack/angular-devtools": "@tanstack/devtools@workspace:*",
+          "@tanstack/devtools-utils": "@tanstack/devtools@workspace:^",
+          "@tanstack/preact-devtools": "@tanstack/devtools@workspace:*",
+          "@tanstack/react-devtools": "@tanstack/devtools@workspace:*",
+          "@tanstack/solid-devtools": "@tanstack/devtools@workspace:*",
+          "@tanstack/vue-devtools": "@tanstack/devtools@workspace:*"
+        },
+        "ledger": {
+          "addedDate": "2026-05-13T14:09:23-04:00"
+        }
+      },
+      "@tanstack/devtools-a11y@workspace:*": {
+        "dependents": {
+          "root": "@tanstack/devtools-a11y (unused override)",
+          "@tanstack/devtools-example-angular-a11y-devtools": "@tanstack/devtools-a11y@^0.1.3",
+          "@tanstack/react-devtools-a11y-example": "@tanstack/devtools-a11y@^0.1.3",
+          "@tanstack/solid-devtools-a11y-example": "@tanstack/devtools-a11y@workspace:*"
+        },
+        "ledger": {
+          "addedDate": "2026-05-13T14:09:23-04:00"
+        }
+      },
+      "@tanstack/react-devtools@workspace:*": {
+        "dependents": {
+          "root": "@tanstack/react-devtools (unused override)",
+          "@tanstack/react-devtools-a11y-example": "@tanstack/react-devtools@^0.10.5",
+          "@tanstack/devtools-example-react-basic": "@tanstack/react-devtools@^0.10.5",
+          "start-repro": "@tanstack/react-devtools@latest",
+          "@tanstack/devtools-custom-devtools": "@tanstack/react-devtools@^0.10.5",
+          "tanstack-start-example-counter": "@tanstack/react-devtools@^0.10.5",
+          "@tanstack/devtools-example-react-https": "@tanstack/react-devtools@^0.10.5",
+          "start": "@tanstack/react-devtools@^0.10.5",
+          "@tanstack/devtools-example-react-time-travel": "@tanstack/react-devtools@^0.10.5"
+        },
+        "ledger": {
+          "addedDate": "2026-05-13T14:09:23-04:00"
+        }
+      },
+      "@tanstack/preact-devtools@workspace:*": {
+        "dependents": {
+          "root": "@tanstack/preact-devtools (unused override)",
+          "@tanstack/devtools-example-preact-basic": "@tanstack/preact-devtools@workspace:*",
+          "@tanstack/devtools-custom-devtools-preact": "@tanstack/preact-devtools@workspace:*"
+        },
+        "ledger": {
+          "addedDate": "2026-05-13T14:09:23-04:00"
+        }
+      },
+      "@tanstack/solid-devtools@workspace:*": {
+        "dependents": {
+          "root": "@tanstack/solid-devtools (unused override)",
+          "@tanstack/solid-devtools-a11y-example": "@tanstack/solid-devtools@^0.8.5",
+          "@tanstack/devtools-example-solid-basic": "@tanstack/solid-devtools@^0.8.5",
+          "@tanstack/devtools-example-devtools-ui": "@tanstack/solid-devtools@^0.8.5",
+          "@tanstack/devtools-example-solid-start": "@tanstack/solid-devtools@^0.8.5"
+        },
+        "ledger": {
+          "addedDate": "2026-05-13T14:09:23-04:00"
+        }
+      },
+      "@tanstack/devtools-vite@workspace:*": {
+        "dependents": {
+          "root": "@tanstack/devtools-vite (unused override)",
+          "@tanstack/devtools-example-preact-basic": "@tanstack/devtools-vite@0.7.0",
+          "@tanstack/react-devtools-a11y-example": "@tanstack/devtools-vite@0.7.0",
+          "@tanstack/devtools-example-react-basic": "@tanstack/devtools-vite@0.7.0",
+          "start-repro": "@tanstack/devtools-vite@0.7.0",
+          "tanstack-start-example-counter": "@tanstack/devtools-vite@0.7.0",
+          "@tanstack/devtools-example-react-https": "@tanstack/devtools-vite@0.7.0",
+          "start": "@tanstack/devtools-vite@0.7.0",
+          "@tanstack/solid-devtools-a11y-example": "@tanstack/devtools-vite@0.7.0",
+          "@tanstack/devtools-example-solid-basic": "@tanstack/devtools-vite@0.7.0",
+          "@tanstack/devtools-example-devtools-ui": "@tanstack/devtools-vite@0.7.0"
+        },
+        "ledger": {
+          "addedDate": "2026-05-13T14:09:23-04:00"
+        }
+      },
+      "@tanstack/angular-devtools@workspace:*": {
+        "dependents": {
+          "root": "@tanstack/angular-devtools (unused override)",
+          "@tanstack/devtools-example-angular-a11y-devtools": "@tanstack/angular-devtools@^0.0.4",
+          "@tanstack/devtools-example-angular-basic": "@tanstack/angular-devtools@^0.0.4",
+          "@tanstack/devtools-example-angular-panel": "@tanstack/angular-devtools@^0.0.4",
+          "@tanstack/devtools-example-angular-with-devtools": "@tanstack/angular-devtools@^0.0.4"
+        },
+        "ledger": {
+          "addedDate": "2026-05-13T14:09:23-04:00"
+        }
+      }
+    }
   }
 }
